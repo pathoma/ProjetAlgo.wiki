@@ -1,1 +1,4 @@
-Welcome to the ProjetAlgo wiki!
+Projet informatique ALGO S4.
+
+Projet: Mots mélé.
+
