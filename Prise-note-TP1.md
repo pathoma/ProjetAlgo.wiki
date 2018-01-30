@@ -7,7 +7,7 @@ I-Explication et compréhension des règles du jeu et de ce qu'on attend de nous
 
 	-chaque endroit dans la matrice où il n'y aurait pas de lettre serais comblé par une lettre aléatoirement.
 
-	-caractéristique de nore jeu: 
+	-caractéristique de notre jeu: 
 				-la matrice de mots mélé et la liste des mots a trouvé devront tout deux apparaitre.
 				-seul la liste de mots à trouvé subira des modification pendant la partie (quand le joueur trouvera un mot,ce mot disparaitra de la liste et quand cette liste sera vide la partie sera gagné
 
