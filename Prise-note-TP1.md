@@ -34,7 +34,7 @@ II-Grand point à aborder dans le codage:
 
 	-3: Outil de comparaison entre le mot choisi et le mot trouvé. (3 types de comparaison)
 		
-		- Type orizontal:
+		- Type horizontal:
 
 		- Type vertical:
 
