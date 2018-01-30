@@ -1,0 +1,25 @@
+1-
+
+Explication et compréhension des règles du jeu et de ce qu'on attend de nous.
+
+	-une matrice contenant les mots mélés (avec des indices sur le bord gauche et haut pour facilité la localisation d'une lettre par le joueur).
+
+	-un tableau représentant la liste des mots à chercher dans la matrices précédente avec chaque mot indexé par une ID pour permettre au joueur de précisé quel mots il à trouvé.
+
+	-chaque endroit dans la matrice où il n'y aurait pas de lettre serais comblé par une lettre aléatoirement.
+
+	-caractéristique de nore jeu: 
+				-la matrice de mots mélé et la liste des mots a trouvé devront tout deux apparaitre.
+				-seul la liste de mots à trouvé subira des modification pendant la partie (quand le joueur trouvera un mot,ce mot disparaitra de la liste et quand cette liste sera vide la partie sera gagné
+
+	-faire une fichier contenant plusieurs liste (donc plusieurs version de mots mélé) donnant donc une durée de vie plus élevé au jeu.
+
+	- Le programme devra donc poser deux questions aux joueur a chaque tour : 
+									-Quel mot avez vous trouvé? :
+									-de quel emplacement à quel emplacement ?(début à fin) :
+	
+	-Un fichier contenant une liste de mots(tout les mots du dictionnaires) puis la programme prendra des mots aléatoirement pour combler un maximum la matrice, et affichera les mots séléectionne dans la liste des mots à trouver.
+
+	-Bonus : Dictionnaire mot Français,anglais, etc....
+
+2-
