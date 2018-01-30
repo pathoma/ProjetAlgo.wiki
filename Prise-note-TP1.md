@@ -26,8 +26,16 @@ I-Explication et compréhension des règles du jeu et de ce qu'on attend de nous
 II-Grand point à aborder dans le codage:
 
 
-	-1: Génarateur de matrice(qui va placer les mots dans la matrice et les entre-mélés)
+	-1: Génarateur de matrice(qui va placer les mots dans la matrice et les entre-mélés).
+		-une fonction aléatoire ou plusieurs semi-aléatoire qui seront tiré au sort a chaque début de partie.
 
-	-2: Liaison entre le programe principal et un fichier contenant un dictionnaire de mot
+	-2: Liaison entre le programe principal et un fichier contenant un dictionnaire de mot.
 
-	-3: Outil de comparaison entre le mot choisi et le mot trouvé.
+
+	-3: Outil de comparaison entre le mot choisi et le mot trouvé. (3 types de comparaison)
+		
+		- Type orizontal:
+
+		- Type vertical:
+
+		- Type diagonal:
