@@ -1,6 +1,5 @@
-1-
+1-Explication et compréhension des règles du jeu et de ce qu'on attend de nous.
 
-Explication et compréhension des règles du jeu et de ce qu'on attend de nous.
 
 	-une matrice contenant les mots mélés (avec des indices sur le bord gauche et haut pour facilité la localisation d'une lettre par le joueur).
 
