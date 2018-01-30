@@ -1,4 +1,4 @@
-1-Explication et compréhension des règles du jeu et de ce qu'on attend de nous.
+I-Explication et compréhension des règles du jeu et de ce qu'on attend de nous.
 
 
 	-une matrice contenant les mots mélés (avec des indices sur le bord gauche et haut pour facilité la localisation d'une lettre par le joueur).
@@ -21,4 +21,13 @@
 
 	-Bonus : Dictionnaire mot Français,anglais, etc....
 
-2-
+
+
+II-Grand point à aborder dans le codage:
+
+
+	-1: Génarateur de matrice(qui va placer les mots dans la matrice et les entre-mélés)
+
+	-2: Liaison entre le programe principal et un fichier contenant un dictionnaire de mot
+
+	-3: Outil de comparaison entre le mot choisi et le mot trouvé.
