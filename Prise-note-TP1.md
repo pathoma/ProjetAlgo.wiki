@@ -39,3 +39,23 @@ II-Grand point à aborder dans le codage:
 		- Type vertical:
 
 		- Type diagonal:
+
+
+III- idée générateur (pseudo aléatoire) :
+
+
+Premier mot:
+
+	-copier la liste du fichier dans un tableau ensuite sortir la taille du tableau N et faire un tirage aléatoire de 0 à N pour avoir un premier mot aléatoire à placer dans la grille.
+
+	-5 position (haut gauche, haut droit, bas gauche,bas droit, milieu) tirage aléatoire de 1 à 5 pour savoir où mettre ce premier mot.
+
+	-ensuite à l'endroit ou à l'envers (0 ou 1) tirage au sort qui fera utliser ou non la fonction inversion.
+
+	-selon la position tirée au sort précédemment 3 direction seront possible (sauf pour le milieu qui en aura 8) par exemple haut gauche : direction vertical bas, horizontal droit ou diagonal bas droit.
+	
+
+Mot suivant:
+
+	
+	-On prend le premier mot et on tire au sort une de ses lettres, ensuite on cherche tous les mot de la liste commencant par cette lettre puis on tire au sort un de ces mots.
